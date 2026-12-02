@@ -1,0 +1,5 @@
+# Architecture
+
+BLE status flows from each provisioned marker and landing sentinel to the gateway. The gateway rejects malformed/oversize records, tracks sequence and freshness, persists locally, and optionally forwards telemetry via TLS MQTT. The mobile client reads gateway/API state; it has no control plane. Markers illuminate locally without any gateway. Gateway/cloud outage therefore affects visibility, not light operation. No cloud account is necessary for local operation.
+
+Threats include spoofing, replay, stale data, depleted cells, optical self-test false negatives, sensor disconnection, radio congestion, clock loss, and gateway restart. Prototype parser only validates framing; production must use authenticated BLE pairing, replay-resistant counters, encrypted storage, MQTT TLS with per-device authorization, signed OTA, key rotation/revocation, and rate limits. Retain only node health and ambient light records; default retention 30 days, configurable and deletable. No identifiable occupancy data is collected.

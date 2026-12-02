@@ -198,6 +198,7 @@ These aren't single chips on a board. Each device system here is:
 | 163 | [ParkKeys](./parkkeys/) | 3 (Site Hub, Instrument Station, Weather Node) | Community Music Access | Local-first public-piano condition reports and steward maintenance context; no audio capture, automated repair decision, or safety certification |
 | 164 | [DeskReady](./deskready/) | 3+ (Gateway, Desk Node×N, Room Node) | Community Computer Labs | Local-first shared workstation readiness check-ins and room context; no user tracking, screen capture, or computer control |
 | 165 | [RainBarrel Sync](./rainbarrel-sync/) | 4 (Gateway, Tank Node, Collection Node, Demand Node) | Rainwater Harvesting | Local-first rainwater capacity, collection, and garden-demand observations; advisory only, no plumbing control or water-quality claims |
+| 166 | [SteadyStep](./steadystep/) | 3+ (Gateway, Landing Sentinel, Light Marker×2+) | Shared Stairwell Lighting Context | Local-first low-voltage marker self-test and landing illumination context; advisory only, no safety certification or mains control |
 
 ## Structure
 

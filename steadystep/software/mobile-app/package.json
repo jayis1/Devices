@@ -1,0 +1,1 @@
+{"name":"steadystep-prototype","version":"0.1.0","private":true,"scripts":{"typecheck":"tsc --noEmit"},"dependencies":{"react":"*","react-native":"*"},"devDependencies":{"typescript":"*"}}

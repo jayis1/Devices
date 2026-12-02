@@ -1,0 +1,6 @@
+Ref,Manufacturer,Part Number,Qty,Description
+U1,Espressif,ESP32-C3-MINI-1-N4,1,BLE MCU module
+U2,Texas Instruments,TPS61165DRVR,1,LED boost driver
+U3,Texas Instruments,OPT101P,1,Photodiode amplifier
+BT1,Various,Protected 1S 5000mAh pack,1,Protected Li-ion battery (provisional)
+D1,Various,White LED module <=350mA,1,LED lighting element (select thermal-rated part)

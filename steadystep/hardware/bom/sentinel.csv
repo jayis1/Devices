@@ -1,0 +1,6 @@
+Ref,Manufacturer,Part Number,Qty,Description
+U1,Espressif,ESP32-C3-MINI-1-N4,1,BLE MCU module
+U2,Vishay,VEML7700-TT,1,Ambient light sensor
+U3,Analog Devices,MAX17048G+T10,1,Battery gauge
+U4,Diodes Inc,AP2112K-3.3TRG1,1,3.3V regulator
+BT1,Various,Protected 1S 3000mAh pack,1,Protected Li-ion battery (provisional)
