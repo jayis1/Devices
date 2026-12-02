@@ -1,0 +1,5 @@
+# Architecture and operational boundaries
+
+Solar and bay observers are electrically separate from the commercial charging subsystem; their only job is context telemetry. BLE payloads are CRC-protected but unauthenticated. The site gateway validates framing, rejects stale observations after 180 seconds, and retains only latest state; MQTT is optional. No control plane exists, so network loss cannot interrupt charging. Gateway reboot loses in-memory latest state; nodes resume advertisements and repopulate state. Node reboot resets sequence and changes boot ID. Cloud/broker failure is non-impacting. Dividers and ADC inputs require calibration, protection, and engineering review before attachment to any real panel/battery.
+
+Threats: spoofed advertisements, replay, physical tampering, malformed frames, and unauthorized API access. Prototype is lab-only; production requires authenticated BLE provisioning, replay window, secure boot, TLS, authenticated API, ACL-scoped MQTT credentials, and signed OTA with rollback. No credentials in source.
