@@ -1,0 +1,3 @@
+# Protocol notes
+
+Version 1 prototype compact JSON: `{"v":1,"id":"rack-1","seq":17,"kind":1,"value":1234}`. Kind 1 is aggregate mass in grams (0..200000); kind 2 is temperature in hundredths °C (-5000..10000). UTF-8, max 256 bytes. Sequence is unsigned 32-bit and monotonic within a boot; receivers reject duplicate/older sequence and retain uptime/reboot context separately. This host parser requires canonical key order and currently tests version, bounds, and truncation. It is not a general JSON parser and does not authenticate identity. BLE GATT service, acknowledgements, secure provisioning, sequence wrap strategy, and replay protection are not implemented. Never treat CRC or an ID string as authentication.

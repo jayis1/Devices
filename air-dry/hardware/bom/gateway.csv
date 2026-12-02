@@ -1,0 +1,7 @@
+Node,Part,Qty,Notes
+Gateway,Raspberry Pi Zero 2 W,1,BLE and local service
+Gateway,Certified 5V 2.5A USB-C supply,1,Hub only
+Air mover,Guarded 5V brushless fan,1,Manufacturer-rated SELV assembly
+Air mover,Logic-level N-MOSFET module,1,Verify gate-level and stall current
+Air mover,Physical series enable switch,1,Interrupt fan supply independently
+Air mover,5V fan supply,1,Separate from node supply; current-limit/fuse per selected fan

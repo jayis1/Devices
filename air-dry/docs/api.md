@@ -1,0 +1,5 @@
+# API and local setup
+
+Install dependencies with `python -m pip install -r software/dashboard/requirements.txt`, then from the dashboard directory run `uvicorn main:app --host 127.0.0.1`. `/health` is liveness; `POST /api/v1/status` accepts `{node_id,kind,seq,value}` with kind `rack` or `climate`; `GET /api/v1/status` returns current in-memory status. Duplicate/older sequence returns 409 and invalid values return 422. Data is memory-only and lost on restart. Do not bind to a public interface: authentication, TLS, durable retention, and per-device authorization are not implemented.
+
+Optional telemetry publish uses `AIRDRY_MQTT_HOST`, `AIRDRY_MQTT_USER`, and `AIRDRY_MQTT_PASSWORD`; optional port defaults to 8883 and CA path to `/etc/ssl/certs/ca-certificates.crt`. The client publishes non-retained status to `airdry/v1/nodes/{node_id}/status` over TLS. Configure broker-side topic ACLs and unique credentials; this API has no device-authentication layer and must remain loopback/local until authentication and authorization are added. MQTT behavior was not tested against a live broker. There are no MQTT commands or offline queue.

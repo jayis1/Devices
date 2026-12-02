@@ -1,0 +1,6 @@
+Node,Reference,Connection,Notes
+Climate,ESP32-C3 GPIO6,SHT31 SDA,4.7k pullup to 3.3V
+Climate,ESP32-C3 GPIO7,SHT31 SCL,4.7k pullup to 3.3V
+Climate,ESP32-C3 GPIO8,Status LED via 1k,Active high
+Climate,SHT31 VDD,3.3V,Decouple locally per datasheet
+Climate,SHT31 GND,System ground,Common with module

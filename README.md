@@ -200,6 +200,7 @@ These aren't single chips on a board. Each device system here is:
 | 165 | [RainBarrel Sync](./rainbarrel-sync/) | 4 (Gateway, Tank Node, Collection Node, Demand Node) | Rainwater Harvesting | Local-first rainwater capacity, collection, and garden-demand observations; advisory only, no plumbing control or water-quality claims |
 | 166 | [SteadyStep](./steadystep/) | 3+ (Gateway, Landing Sentinel, Light Marker×2+) | Shared Stairwell Lighting Context | Local-first low-voltage marker self-test and landing illumination context; advisory only, no safety certification or mains control |
 | 167 | [StallSignal](./stall-signal/) | 4 (Site Gateway, Stall Node×N, Supply Node, Staff Check-in) | Shared Public Restrooms | Privacy-preserving stall availability bands and supply/maintenance context for facilities staff; no cameras, identity tracking, or sanitation claims |
+| 168 | [AirDry](./air-dry/) | 4 (Gateway, Rack Node×N, Climate Node, Air Mover) | Entryway Drying | Local-first wet footwear and outerwear drying progress context with aggregate rack weighing, room climate, and guarded unheated low-voltage airflow |
 
 ## Structure
 

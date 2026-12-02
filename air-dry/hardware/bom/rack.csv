@@ -1,0 +1,7 @@
+Node,Reference,Connection,Notes
+Rack,ESP32-C3 GPIO4,HX711 DOUT,3.3V logic
+Rack,ESP32-C3 GPIO5,HX711 SCK,3.3V logic
+Rack,ESP32-C3 GPIO8,Status LED via 1k,Active high
+Rack,ESP32-C3 GPIO9,Zero button to GND,Enable internal pullup
+Rack,HX711 E+/E-/A+/A-,Four half-bridge load cells,Follow cell wiring and calibrate
+Rack,USB 5V,Module board input,Use board regulator and protected source
