@@ -199,6 +199,7 @@ These aren't single chips on a board. Each device system here is:
 | 164 | [DeskReady](./deskready/) | 3+ (Gateway, Desk Node×N, Room Node) | Community Computer Labs | Local-first shared workstation readiness check-ins and room context; no user tracking, screen capture, or computer control |
 | 165 | [RainBarrel Sync](./rainbarrel-sync/) | 4 (Gateway, Tank Node, Collection Node, Demand Node) | Rainwater Harvesting | Local-first rainwater capacity, collection, and garden-demand observations; advisory only, no plumbing control or water-quality claims |
 | 166 | [SteadyStep](./steadystep/) | 3+ (Gateway, Landing Sentinel, Light Marker×2+) | Shared Stairwell Lighting Context | Local-first low-voltage marker self-test and landing illumination context; advisory only, no safety certification or mains control |
+| 167 | [StallSignal](./stall-signal/) | 4 (Site Gateway, Stall Node×N, Supply Node, Staff Check-in) | Shared Public Restrooms | Privacy-preserving stall availability bands and supply/maintenance context for facilities staff; no cameras, identity tracking, or sanitation claims |
 
 ## Structure
 

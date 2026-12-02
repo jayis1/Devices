@@ -1,0 +1,9 @@
+Reference,Description,Manufacturer part number,Qty,Package/footprint,Notes
+U1,Wi-Fi/BLE microcontroller module,ESP32-C3-MINI-1-N4,1,module,3.3V; exact layout/reference design required
+U2,3.3V LDO regulator,AP2112K-3.3TRG1,1,SOT-23-5,3.3V rail only; input source finalized in prototype
+J1,4-way dry-contact terminal,Generic keyed terminal block,1,through-hole,External stock switches; protect inputs in final design
+SW1,staff service pushbutton,Generic momentary NO,1,through-hole,GPIO6 to ground
+D1,indicator LED,Generic green LED,1,0603,GPIO7 via 1k resistor (pin assignment needs firmware integration)
+R1,LED resistor,Generic 1k 1%,1,0603,series with D1
+C1,decoupling capacitor,Generic 100nF X7R,1,0603,near module supply
+C2,bulk capacitor,Generic 10uF X7R,1,0805,near regulator output

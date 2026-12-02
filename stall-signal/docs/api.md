@@ -1,0 +1,3 @@
+# API v1
+
+Authored by jayis1. Prototype; bind to loopback/private site LAN only. No auth is implemented: do not expose publicly. `GET /api/v1/status` returns `{ "free": 2, "in_use": 1, "unknown": 1, "stale": 1 }`, aggregates only. `POST /api/v1/node-event` accepts one protocol-v1 event (max 256 bytes); intended for gateway ingestion, not direct public access. Staff flags require physical node button. Optional MQTT publishes `stall-signal/<site-id>/aggregate` only; no identifying event stream. Configure TLS verification and topic ACLs in any deployment. API data is in-memory and cleared on restart; MQTT disabled by default.

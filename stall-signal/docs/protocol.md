@@ -1,0 +1,7 @@
+# Protocol v1
+
+Authored by jayis1. Prototype application payload, not a secure wire protocol. Transport proposal: BLE GATT notifications with max encoded payload 256 bytes. Site-admin provisions stable opaque IDs; no user or stall names in advertisement. Pairing requires physical button. Production must add authenticated encryption, per-device unique keys, replay protection persisted across reboot, revocation and authenticated updates before deployment.
+
+Envelope required fields: `v` integer exactly 1; `id` 1–32 ASCII chars; `seq` unsigned 32-bit; `kind` `stall|supply`; `uptime_s` uint32. Stall fields: `door` `open|closed|fault|unknown`, `service` boolean. Supply fields: `stock` `low|ok|unknown`, `service` boolean. Reject unknown versions, duplicate keys, invalid enum, non-UTF8, >256 bytes, or wrong kind-specific fields. Sequence is per boot and wraps only after reboot; this unauthenticated prototype cannot distinguish a spoofed reboot, hence not suitable for hostile RF.
+
+Gateway deduplicates per node/session and timestamps receipt with its own monotonic clock. Reports older than 180 seconds are stale; stale and absent are unknown. Retries are transport-managed; clients must treat status updates as idempotent replacement snapshots. No node commands are defined. No clock synchronization or cloud dependency is required.

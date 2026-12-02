@@ -1,0 +1,4 @@
+Reference,Description,Manufacturer part number,Qty,Package/footprint,Notes
+U1,Single-board gateway computer,Raspberry Pi Zero 2 W,1,board,5V USB powered; BLE/Wi-Fi; local dashboard
+PS1,Certified USB 5V supply,Manufacturer-approved 5V 2.5A supply,1,external,Use certified regional product
+SD1,microSD endurance storage,Industrial microSD 16GB,1,card,Optional; local ephemeral state otherwise

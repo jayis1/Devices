@@ -1,0 +1,1 @@
+{"name":"stall-signal","version":"0.1.0","private":true,"description":"Prototype UI contract stub by jayis1","main":"App.tsx","scripts":{"typecheck":"tsc --noEmit"},"dependencies":{"react":"*","react-native":"*"},"devDependencies":{"typescript":"*"}}
