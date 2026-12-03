@@ -1,0 +1,3 @@
+# Prototype API
+
+`POST /events` accepts JSON fields `version` (integer 1), `node` (string), `boot` (integer), `seq` (integer 0..65535), `kind` (string), `observed_at` (ISO-8601 string), and `payload` (object). Duplicate `(node,boot,seq)` events are idempotent. `GET /status` returns the latest event count and inventory observations held in process memory. Prototype has no authentication or persistence: bind only to a trusted local development interface; never expose publicly. Production needs TLS, scoped site authorization, durable storage, validation/rate limits, retention/deletion, and MQTT ACLs.

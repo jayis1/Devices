@@ -1,0 +1,12 @@
+manufacturer,part_number,description,quantity,notes
+Espressif,ESP32-S3-WROOM-1-N8,Hub module,1,Use certified module antenna keepout
+Solomon Systech,SSD1306,128x64 OLED controller/module,1,3.3V I2C module
+Analog Devices,DS3231,RTC module,1,Confirm module pullups and backup cell
+Raytac,MDBT50Q-RX,Cabinet BLE module,1,Use module reference design
+Omron,SS-5GL2,Lever microswitch cabinet contact,1,Verify lifecycle and mounting
+Generic,SPST-NO momentary switch,Check-in button,1,3.3V GPIO input
+Generic,AA NiMH cell,Protected cabinet power source,2,No charging in node
+Raspberry Pi,SC0915,Pico RP2040 board,1,USB powered
+Generic,UART barcode scanner,Optional intake scanner,1,Select 3.3V UART or host HID variant
+Generic,1 kohm resistor,LED series resistor,1,3.3V GPIO
+Generic,100 nF ceramic capacitor,Local decoupling,3,One per module/board

@@ -1,0 +1,7 @@
+# Protocol v1
+
+Binary frame (little endian): version u8=1, role u8 (1 hub, 2 cabinet, 3 intake), sequence u16, kind u8, payload length u8 (0–20), payload, CRC-16/CCITT-FALSE u16 over header+payload. Shared C encode/decode is `firmware/common/protocol.h`. CRC detects accidental corruption only; it is not authentication. Reject unknown versions, lengths above 20, wrong total length, or CRC failures. Wrap sequence modulo 65536; production identity must pair node ID with a persistent boot counter. Deduplicate on `(site,node,boot,sequence)`.
+
+Kinds: 1 cabinet-open (empty payload); 2 check-in (one-byte status 0 reviewed/1 attention); 3 stock observation (payload is opaque item-code digest 8 bytes, quantity u8, expiry days since 2020-01-01 u16 LE); 4 health (battery mV u16, flags u8). Units: battery mV, expiry day UTC. Do not send names or patient details. Events are advisory and user-entered.
+
+Transport gateway mapping: MQTT `firstaid/v1/{site}/{node}/event`, JSON `{version,node,boot,seq,kind,observed_at,payload}`; TLS required in deployment and per-node publish-only ACL. HTTPS API prototype uses POST `/events` with object validation. Retry with bounded exponential backoff; receiver must be idempotent. Local storage queue is bounded; overflow raises visible degraded status and discards oldest events. Clock unavailable means timestamp uncertainty must be surfaced, not silently corrected. No command channel or remote actuation exists.
