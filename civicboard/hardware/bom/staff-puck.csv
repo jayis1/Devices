@@ -1,0 +1,7 @@
+ref,description,quantity,notes
+nRF52840 module,nRF52840 BLE module,1,Verify module variant and antenna region
+Tactile switch,Reviewed button,1,Debounced GPIO input
+Tactile switch,Needs attention button,1,Debounced GPIO input
+Status LED,Low-current indicator,1,Series resistor sized for GPIO current
+AA NiMH cell,Rechargeable battery,2,Protected holder; external charger only
+3V3 regulator,Low quiescent current regulator,1,Validate battery voltage range

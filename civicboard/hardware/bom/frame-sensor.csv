@@ -1,0 +1,7 @@
+ref,description,quantity,notes
+nRF52840 module,nRF52840 BLE module,1,Verify module variant and antenna region
+VEML7700,Ambient light sensor,1,I2C 3.3V
+Reed switch,Frame open sensor,1,Normally closed preferred, debounce in firmware
+Tactile switch,Explicit staff check-in,1,No identity data
+AA NiMH cell,Rechargeable battery,2,Protected holder; external charger only
+3V3 regulator,Low quiescent current regulator,1,Validate battery voltage range

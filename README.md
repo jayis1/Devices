@@ -203,6 +203,7 @@ These aren't single chips on a board. Each device system here is:
 | 168 | [AirDry](./air-dry/) | 4 (Gateway, Rack Node×N, Climate Node, Air Mover) | Entryway Drying | Local-first wet footwear and outerwear drying progress context with aggregate rack weighing, room climate, and guarded unheated low-voltage airflow |
 | 169 | [SunShare](./sunshare/) | 3 (Site Gateway, Solar Observer, Bay Observer) | Community Solar Charging | Portable, privacy-preserving solar-powered shared USB charging readiness context; observers only, no user tracking or charger control |
 | 170 | [AirQueue](./airqueue/) | 3 (Room Sentinel, Display Hub, Local Gateway) | Shared-Room Ventilation Context | Anonymous local CO₂/T/RH context with operator check-ins and stale-aware advisory display; no occupancy sensing, HVAC control, or health claims |
+| 171 | [CivicBoard](./civicboard/) | 3 (Gateway, Frame Sensor×N, Staff Puck) | Community Information Access | Local-first notice-board freshness and accessibility-variant check-ins; no reader tracking, poster imaging, or automated compliance claims |
 
 ## Structure
 

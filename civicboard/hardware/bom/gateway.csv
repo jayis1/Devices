@@ -1,0 +1,8 @@
+ref,description,quantity,notes
+ESP32-S3-WROOM-1-N8,ESP32-S3 module,1,Gateway MCU and BLE/Wi-Fi; verify antenna keepout
+W5500,Ethernet controller optional,1,Optional wired LAN
+DS3231,RTC module/chip,1,Use backup cell per datasheet
+1.54in e-paper,SPI display,1,3.3V logic; verify panel controller
+USB-C receptacle,Power input,1,5V SELV source only
+3V3 regulator,Low-noise regulator,1,Design for measured peak current + margin
+ESD array,USB protection,1,Select compatible capacitance
