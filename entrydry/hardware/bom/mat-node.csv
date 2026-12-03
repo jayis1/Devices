@@ -1,0 +1,6 @@
+reference,qty,description,manufacturer_part,notes
+U1,1,nRF52840 module,Raytac MDBT50Q-RX,verify exact module variant/pin map
+B1,2,AA NiMH cell,TBD,nominal 2.4V; do not connect until boost design validated
+R1,1,100k series input protection resistor,TBD,ADC path protection
+J1,1,2-pin replaceable electrode connector,TBD,seal against cleaning moisture
+E1,1,interdigitated electrode pair,custom copper,Treat only as relative conductivity sensor

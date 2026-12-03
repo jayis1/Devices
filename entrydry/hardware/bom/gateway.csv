@@ -1,0 +1,6 @@
+reference,qty,description,manufacturer_part,notes
+U1,1,Wi-Fi/BLE MCU module,ESP32-S3-WROOM-1-N8,verify antenna clearance and Espressif reference supply
+J1,1,USB-C receptacle, TBD,USB 5 V input; add CC resistors and ESD per design
+DS1,1,128x64 OLED module SSD1306, TBD,3.3 V I2C compatible module
+R1-R2,2,4.7k resistor, TBD,I2C pullups if not already present
+C1-C3,3,100nF ceramic capacitor, TBD,local decoupling per layout review

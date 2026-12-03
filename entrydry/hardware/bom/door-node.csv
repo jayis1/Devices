@@ -1,0 +1,6 @@
+reference,qty,description,manufacturer_part,notes
+U1,1,nRF52840 module,Raytac MDBT50Q-RX,verify exact module variant/pin map
+B1,2,AA NiMH cell,TBD,nominal 2.4V; regulator design unresolved
+S1,1,reed switch,TBD,dry contact
+S2,1,momentary pushbutton,TBD,staff check-in
+R1,1,10k resistor,TBD,optional external pullup

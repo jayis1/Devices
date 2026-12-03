@@ -1,0 +1,6 @@
+reference,qty,description,manufacturer_part,notes
+U1,1,Raspberry Pi Pico W,SC0918,USB CDC peripheral; verify revision
+S1-S3,3,momentary pushbutton,TBD,explicit staff check-in actions
+D1,1,LED,TBD,status only
+R1,1,1k resistor,TBD,LED current limit
+J1,1,USB cable,USB-A to micro-USB,TBD host must support USB CDC
