@@ -1,0 +1,6 @@
+# connection record only; not a native KiCad schematic
+node: room-sentinel
+mcu: ESP32-C3-MINI-1-N4
+sensor: SCD41-D-R2, I2C address 0x62
+SDA: GPIO6; SCL: GPIO7; EN: GPIO4; LED: GPIO8; service button: GPIO9
+power: certified 5V USB -> regulated 3V3; common ground; 100nF + 10uF local bypass

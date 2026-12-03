@@ -202,6 +202,7 @@ These aren't single chips on a board. Each device system here is:
 | 167 | [StallSignal](./stall-signal/) | 4 (Site Gateway, Stall Node×N, Supply Node, Staff Check-in) | Shared Public Restrooms | Privacy-preserving stall availability bands and supply/maintenance context for facilities staff; no cameras, identity tracking, or sanitation claims |
 | 168 | [AirDry](./air-dry/) | 4 (Gateway, Rack Node×N, Climate Node, Air Mover) | Entryway Drying | Local-first wet footwear and outerwear drying progress context with aggregate rack weighing, room climate, and guarded unheated low-voltage airflow |
 | 169 | [SunShare](./sunshare/) | 3 (Site Gateway, Solar Observer, Bay Observer) | Community Solar Charging | Portable, privacy-preserving solar-powered shared USB charging readiness context; observers only, no user tracking or charger control |
+| 170 | [AirQueue](./airqueue/) | 3 (Room Sentinel, Display Hub, Local Gateway) | Shared-Room Ventilation Context | Anonymous local CO₂/T/RH context with operator check-ins and stale-aware advisory display; no occupancy sensing, HVAC control, or health claims |
 
 ## Structure
 

@@ -1,0 +1,9 @@
+Reference BOM; verify exact vendor module before procurement.
+Node,Part,Qty,Notes
+Room Sentinel,ESP32-C3-MINI-1-N4,1,BLE MCU
+Room Sentinel,SCD41-D-R2,1,CO2 temperature humidity sensor
+Room Sentinel,4.7k ohm resistor,2,I2C pullups if absent
+Room Sentinel,100nF capacitor,1,local bypass
+Room Sentinel,10uF capacitor,1,local bulk bypass
+Room Sentinel,5V USB supply,1,certified SELV supply
+Room Sentinel,3.3V regulator module,1,500mA minimum

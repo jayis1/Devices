@@ -1,0 +1,6 @@
+Reference BOM; exact display controller depends on selected module.
+Node,Part,Qty,Notes
+Hub,Raspberry Pi Zero 2 W,1,BLE and local service
+Hub,2.9in SPI e-paper module,1,Confirm controller/pinout
+Hub,Normally-open momentary button,1,Manual ventilation check-in
+Hub,5V 2.5A USB supply,1,Certified SELV supply
