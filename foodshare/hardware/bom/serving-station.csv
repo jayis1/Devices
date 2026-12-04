@@ -1,0 +1,7 @@
+designator,manufacturer,part_number,description,qty,node,notes
+U1,Espressif,ESP32-C3-MINI-1,Wi-Fi/BLE module,1,serving-station,Confirm module revision and antenna keepout
+U2,Avia,HX711,24-bit load-cell ADC,1,serving-station,3.3V logic
+LC1,Generic,5kg-bar,Load cell 5 kg,1,serving-station,Mechanical mounting required
+SW1,Generic,IP-rated-NO,Sealed momentary pushbutton,1,serving-station,Volunteer check-in
+PS1,Generic,USB-5V-2A,SELV regulated USB supply,1,serving-station,Certified regional supply
+REG1,TI,TLV75533P,3.3V LDO,1,serving-station,Input/output capacitors per datasheet

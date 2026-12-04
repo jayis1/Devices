@@ -1,0 +1,3 @@
+# FoodShare v1 protocol
+
+UTF-8 JSON object, maximum 1024 encoded bytes. Required: version=1, node_id 1..32 chars, boot_id 1..64 chars, sequence uint32, observed_at RFC3339 timestamp with timezone, kind=weight|checkin, quality=valid|degraded|unknown. Weight event requires integer weight_g within -100000..100000. Checkin event requires action=offer_declared|inspection_confirmed and excludes weight_g. MQTT: `foodshare/v1/sites/{site_id}/nodes/{node_id}/events`. TLS and individual node credentials/ACLs required in deployment. CRC or TLS is not a substitute for application authorization. Delayed events retain source timestamp and must not overwrite newer current state. Duplicate key is node_id+boot_id+sequence.

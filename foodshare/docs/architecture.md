@@ -1,0 +1,5 @@
+# FoodShare Architecture
+
+Two remote scales report aggregate weight context; explicit button presses describe volunteer-declared offers/inspection. The hub buffers observations and bridges to MQTT. Backend consumes telemetry; app displays freshness and state. Nodes never infer donation eligibility or food safety. Failure modes: missing sensor -> UNKNOWN; low power/reboot -> heartbeat gap; duplicate packets -> deduplicate by node/boot/sequence; offline queue overflow -> discard oldest and surface loss counter; invalid calibration -> block valid quality. Human inspection is mandatory before sharing. Validate load-cell mechanical mounts, sanitation-compatible surfaces, calibration across load range, and site privacy practices before pilot.
+
+Hardware is SELV 5 V USB only. ESP32-C3 module GPIOs are assigned below; confirm module revision and boot-strapping constraints against vendor datasheet before PCB release. HX711 is powered at 3.3 V; load-cell excitation from the module's regulated rail is provisional. No battery charger is included. External supply must be certified for the deployment region.

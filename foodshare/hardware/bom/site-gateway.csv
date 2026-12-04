@@ -1,0 +1,4 @@
+designator,manufacturer,part_number,description,qty,node,notes
+U1,Raspberry Pi,Zero 2 W,Gateway computer,1,site-gateway,Wi-Fi; no included power supply
+SD1,Generic,16GB-high-endurance,microSD storage,1,site-gateway,Availability varies
+PS1,Generic,USB-5V-2.5A,SELV regulated USB supply,1,site-gateway,Certified regional supply
