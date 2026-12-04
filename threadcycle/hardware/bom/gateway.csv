@@ -1,0 +1,4 @@
+reference,description,manufacturer_part,quantity,notes
+U1,ESP32-C6-WROOM-1-N8,Espressif,1,Verify module variant and antenna keepout
+J1,USB-C receptacle,Generic,1,USB 5 V power and service
+U2,3.3 V regulator >=500 mA,Generic,1,Select after peak-current review

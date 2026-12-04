@@ -1,0 +1,7 @@
+reference,description,manufacturer_part,quantity,notes
+U1,ESP32-C6-WROOM-1-N8,Espressif,1,Verify module variant and antenna keepout
+J1,USB-C receptacle,Generic,1,USB 5 V power and service
+U2,3.3 V regulator >=500 mA,Generic,1,Select after peak-current review
+U3,HX711 load-cell ADC,Avia Semiconductor,1,Use 3.3 V logic-compatible module
+LS1,5 kg single-point load cell,Generic,1,Calibration required; not legal-for-trade
+SW1-SW3,Normally-open pushbutton,Generic,3,Volunteer selection and tare
