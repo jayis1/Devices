@@ -208,6 +208,7 @@ These aren't single chips on a board. Each device system here is:
 | 173 | [EntryDry](./entrydry/) | 4 (Gateway, Mat Node×N, Door Node, Staff Puck) | Shared-Building Entrance Readiness | Local-first relative entrance-mat moisture and door-context observations with staff-confirmed inspection check-ins; no slip detection, safety claims, or actuation |
 | 174 | [CrossSafe](./crosssafe/) | 4 (Site Gateway, Count Head×2, Staff Puck) | School-Zone Crossing Context | Privacy-first aggregate crossing observations and equipment-health context for human inspection; no identity tracking, traffic control, or safety certification |
 | 175 | [FoodShare](./foodshare/) | 3 (Gateway, Serving Scale, Share-Shelf Scale) | Community Meal Surplus Coordination | Local-first aggregate weight-change context and volunteer-declared handoffs; no food-safety decisions, recipient tracking, or appliance control |
+| 176 | [SeedlingCircle](./seedling-circle/) | 3 (Gateway, Tray Node, Context Node) | Community Seedling Exchange | Local-first volunteer coordination of seedling tray availability and ambient context; no recipient tracking, plant diagnosis, or automated watering |
 
 ## Structure
 

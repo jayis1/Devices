@@ -1,0 +1,7 @@
+# SeedlingCircle event protocol v1
+
+Encoding: UTF-8 JSON, maximum 1024 bytes. Required keys: `version` integer 1, `node_id` string 1–32 ASCII chars, `boot_id` string 1–36 chars, `sequence` uint32, `observed_at` RFC3339 UTC timestamp, `kind` enum. Kinds: `tray_weight` requires integer `weight_g` in -100000..100000; `handoff` requires `action` from `offered`, `taken`, `checked`; `ambient` allows `temp_c` (-40..85), `rh_pct` (0..100), `lux` (0..200000). At least one ambient reading required. Unknown keys ignored; invalid required fields/ranges rejected. Units are explicit; weight is relative calibrated tray mass, not plant count.
+
+MQTT topic: `seedlingcircle/v1/sites/{site}/nodes/{node}/events`; topic identity must match payload node identity. QoS 1; consumers deduplicate `(node_id,boot_id,sequence)`. `boot_id` is regenerated per boot; sequence increments monotonically within boot. Delayed events older than 30 minutes remain in history but are marked stale in the user interface. Keep at most 256 records per node locally, discard oldest beyond bound, expire after 24 hours. Retry with bounded exponential delay; no command or OTA topic exists.
+
+TLS certificate validation and per-device credentials/ACLs are required for MQTT deployment. CRC or JSON validity is not authentication. Never use public anonymous brokers. This is a schema contract, not an implemented radio stack.

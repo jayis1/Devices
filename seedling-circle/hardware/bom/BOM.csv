@@ -1,0 +1,15 @@
+# Candidate BOM; availability/pricing not checked
+reference,description,qty,node,notes
+ESP32-C3-MINI-1,Espressif Wi-Fi/BLE module,1,tray/context,Module design requires antenna keepout and approved layout
+HX711,24-bit load-cell ADC module/chip,1,tray,Use 3.3V-compatible board
+5kg single-point load cell,platform load sensor,1,tray,Match mechanics; overload stops required
+SHT31-DIS-B2.5KS,Sensirion temperature/RH sensor,1,context,Confirm package/footprint
+VEML7700-TR,Vishay ambient light sensor,1,context,Confirm package/footprint
+Raspberry Pi Zero 2 W,local gateway,1,gateway,5V USB supply
+16GB microSD,storage,1,gateway,Industrial/endurance candidate
+USB 5V 1A supply,SELV node power,2,tray/context,Certified supply recommended
+USB 5V 2A supply,SELV gateway power,1,gateway,Certified supply recommended
+4.7k resistor,I2C pull-up,2,context,To 3.3V
+100nF ceramic capacitor,local decoupling,3,all,Near IC supply pins
+10uF ceramic capacitor,bulk decoupling,2,nodes,Near regulator/load
+momentary sealed button,volunteer check-in,1,tray,GPIO to ground with pull-up
