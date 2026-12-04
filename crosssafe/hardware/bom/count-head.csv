@@ -1,0 +1,10 @@
+# CSV is intentionally vendor-neutral proposal; validate exact module variant before purchase.
+reference,part,description,qty,notes
+U1,ESP32-C3-MINI-1,Wi-Fi/BLE MCU module,1,3.3V; confirm pin availability and module certification
+U2,U? VL53L1X,Time-of-flight sensor breakout,2,Use documented 3.3V-compatible breakout; exact vendor TBD
+U3,AP2112K-3.3,3.3V regulator,1,Verify peak Wi-Fi current and thermal design; alternatives sized to load
+J1,USB-C- receptacle,5V power input,1,USB-C sink resistors and ESD protection required
+D1,SMBJ5.0A,5V transient protection,1,Selection subject to cable/transient review
+R1-R2,4.7k, I2C pull-ups,2,Only fit if breakout does not already include pull-ups
+C1,10uF,bulk capacitor,1,Place at regulator input per datasheet
+C2-C3,100nF,decoupling capacitor,2,Place near sensor/module supply pins

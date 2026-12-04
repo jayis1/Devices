@@ -206,6 +206,7 @@ These aren't single chips on a board. Each device system here is:
 | 171 | [CivicBoard](./civicboard/) | 3 (Gateway, Frame Sensor×N, Staff Puck) | Community Information Access | Local-first notice-board freshness and accessibility-variant check-ins; no reader tracking, poster imaging, or automated compliance claims |
 | 172 | [FirstAidReady](./firstaid-ready/) | 3+ (Home Hub, Cabinet Node×N, Intake Dock) | First-Aid Kit Readiness | Local-first household and small-venue first-aid inventory, expiry reminders, and check-in context; no treatment advice, medical-device function, or emergency dispatch |
 | 173 | [EntryDry](./entrydry/) | 4 (Gateway, Mat Node×N, Door Node, Staff Puck) | Shared-Building Entrance Readiness | Local-first relative entrance-mat moisture and door-context observations with staff-confirmed inspection check-ins; no slip detection, safety claims, or actuation |
+| 174 | [CrossSafe](./crosssafe/) | 4 (Site Gateway, Count Head×2, Staff Puck) | School-Zone Crossing Context | Privacy-first aggregate crossing observations and equipment-health context for human inspection; no identity tracking, traffic control, or safety certification |
 
 ## Structure
 

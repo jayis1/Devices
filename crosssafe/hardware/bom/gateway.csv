@@ -1,0 +1,4 @@
+reference,part,description,qty,notes
+U1,Raspberry Pi Zero 2 W,Gateway computer,1,No roadway control; local display and buffering
+DS1,2.9in e-paper SPI module,Local status display,1,Exact panel/controller variant must be selected
+PS1,5V USB-C certified SELV supply,Gateway power,1,Provide suitable current rating and enclosure strain relief
