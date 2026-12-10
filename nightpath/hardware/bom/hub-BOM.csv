@@ -1,0 +1,4 @@
+ref,qty,manufacturer,part_number,description,notes
+U1,1,Raspberry Pi,Raspberry Pi Zero 2 W,Gateway computer,Part number SC0510
+J1,1,SanDisk,Ultra microSD 16GB,microSD storage,Capacity minimum
+PS1,1,Any,Certified 5V USB supply,Gateway power,SELV regulated supply

@@ -1,0 +1,9 @@
+# Architecture and failure behavior
+
+Gateway service maps configured doorway events to named local marker groups; event text never selects the route. Default policy: a fresh valid presence event can request a low preset (12%) for at most 20 seconds; additional fresh events may refresh only up to the hardware's 60-second limit. Per-node maximum brightness is locally configured and never accepted from the sensor. Manual marker button gives a brief low-level local light, independent of Wi-Fi.
+
+Doorway sentinel: LD2410C radar module via UART to ESP32-C6; module's presence output is advisory and needs site commissioning to avoid false triggers through walls. The module emits presence only; do not capture raw radar data. Hub: Pi Zero 2 W on private LAN, local MQTT broker and FastAPI, SQLite optional event cache. Marker: ESP32-C6 receives bounded command and drives a 5 V addressable strip through a 5 V-compatible buffer. Use common ground, fuse near supply, suitable wire gauge and injection for strip length. LED power depends on strip choice; supply sizing must be calculated from actual LEDs and firmware limit; avoid assuming the USB adapter can drive a long strip.
+
+Failure states: hub/network/broker loss => output times out; node reboot => off; stale/malformed event => no command; stuck sensor => freshness alarm, no continuing extension; power loss => dark and ordinary household switches remain the fallback. No mains, door locks, emergency dispatch, or autonomous egress decisions. Users should not depend on NightPath for safe mobility.
+
+Privacy: event-only sensing, no audio/video. Default local operation. Retain at most seven days; delete database for erasure. Security gates before remote access: TLS, unique node credentials, ACLs, authenticated app users, rotation/revocation, rate limits and threat review.

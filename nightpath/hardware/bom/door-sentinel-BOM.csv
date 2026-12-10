@@ -1,0 +1,4 @@
+ref,qty,manufacturer,part_number,description,notes
+U1,1,Espressif,ESP32-C6-WROOM-1-N8,Wi-Fi/BLE MCU module,Verify module antenna and footprint
+U2,1,Hi-Link,LD2410C,mmWave presence sensor module,UART; verify exact carrier logic/power requirements
+PS1,1,Any,Certified 5V USB supply,Power,SELV supply

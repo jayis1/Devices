@@ -1,0 +1,7 @@
+ref,qty,manufacturer,part_number,description,notes
+U1,1,Espressif,ESP32-C6-WROOM-1-N8,Wi-Fi MCU module,Verify module antenna and footprint
+U2,1,Texas Instruments,SN74AHCT1G125,5V logic buffer,Use decoupling; verify package
+Q1,1,Any,Logic-level N-MOSFET,Optional low-side switching,Select by strip current and thermal design
+LED1,1,Any,5V addressable LED strip,Low-level route marker,Length and current budget site-specific
+PS1,1,Any,Certified 5V supply,LED/node power,Size to measured strip load; fuse close to source
+SW1,1,Any,Normally-open momentary switch,Manual local light request,GPIO active-low
