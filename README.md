@@ -211,6 +211,7 @@ These aren't single chips on a board. Each device system here is:
 | 175 | [FoodShare](./foodshare/) | 3 (Gateway, Serving Scale, Share-Shelf Scale) | Community Meal Surplus Coordination | Local-first aggregate weight-change context and volunteer-declared handoffs; no food-safety decisions, recipient tracking, or appliance control |
 | 176 | [SeedlingCircle](./seedling-circle/) | 3 (Gateway, Tray Node, Context Node) | Community Seedling Exchange | Local-first volunteer coordination of seedling tray availability and ambient context; no recipient tracking, plant diagnosis, or automated watering |
 | 177 | [ThreadCycle](./threadcycle/) | 4 (Gateway, Intake Station, Bin Node×2) | Community Textile Reuse | Local-first volunteer-selected textile intake routing and approximate bin-capacity context; no donor tracking, automated garment diagnosis, or disposal decisions |
+| 179 | [PicnicReady](./picnic-ready/) | 3 (Site Gateway, Table Check-in, Approach Check-in) | Community Picnic-Site Readiness | Freshness-aware, steward-entered table and approach condition observations; advisory only, no visitor tracking, accessibility certification, or safety claims |
 
 ## Structure
 

@@ -1,0 +1,5 @@
+# Contract
+
+Schema version 1 event object: `{schema_version: 1, event_id: UUID, node_id: string, sequence: uint32, observed_at: RFC3339 UTC, state: checked|needs_attention}`. `event_id` provides deduplication at the gateway; `sequence` is diagnostic across reboot epochs, not a global ordering clock. `state` is a human observation, never a certification. MQTT topic pattern: `picnicready/v1/{site_id}/{node_id}/observation`, QoS 1, non-retained. Maximum JSON payload 512 bytes. Unknown versions, identities, enum values and oversized payloads are rejected. Retries must reuse the same event ID. The reference firmware does not implement MQTT, cryptographic authentication, or persistent queueing.
+
+The gateway receipt time is used for freshness. Device time is informational. Duplicate delivery is idempotent. A node reboot or network outage means observations may be absent; consumers must show unknown/stale, not ready. Production requires TLS, unique provisioned credentials, per-topic ACLs, replay-aware provisioning, and bounded queues. Never publish operator secrets in this repository.

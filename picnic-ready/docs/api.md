@@ -1,0 +1,3 @@
+# API reference
+
+`POST /events` accepts the version 1 event object in `../protocol.md`; returns 202 for new and duplicate events, 422 for unknown node or invalid fields. `GET /status` returns the latest received state for each configured node and a stale flag (24-hour threshold); absence is `unknown` and stale. The current implementation keeps state in process memory, has no auth, MQTT, persistence, retention, rate limiting, or production deployment hardening. Bind to loopback in local testing. Do not expose it publicly. Production must add authentication/authorization, durable storage, bounded request/body sizes, deletion policy and audit logging that avoids sensitive data.

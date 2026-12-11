@@ -1,0 +1,1 @@
+{"name":"picnic-ready-prototype","version":"0.1.0","private":true,"main":"App.tsx","scripts":{"start":"expo start"},"dependencies":{"expo":"*","react":"*","react-native":"*"}}

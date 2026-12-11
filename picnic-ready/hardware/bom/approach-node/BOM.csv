@@ -1,0 +1,7 @@
+Reference, verify board revision and distributor stock before purchase.
+Ref,Qty,Part,Manufacturer,Notes
+U1,1,ESP32-C6-DevKitC-1,Espressif,USB-powered development board; verify current revision
+SW1-SW2,2,Normally-open momentary pushbutton,Generic,Panel-mounted dry-contact buttons
+D1,1,LED 3mm,Generic,Low-current indicator
+R1,1,1 kOhm resistor,Generic,LED series resistor
+J1,1,USB-C cable and regulated 5V supply,Generic,Supply rating determined by board and cable
