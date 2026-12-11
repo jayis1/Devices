@@ -1,0 +1,1 @@
+Reference wiring only; not a PCB schematic. ESP32-C6 DevKitC-1 USB 5V; GPIO4/5 buttons on material node, GPIO4/5/6 on beacon (switch to GND, internal pull-up); GPIO8 LED through 1kΩ to GND. Verify exact board revision and strapping constraints before build. Hub: Pi Zero 2 W USB 5V, no custom PCB.

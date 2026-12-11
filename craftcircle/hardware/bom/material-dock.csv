@@ -1,0 +1,6 @@
+reference,description,quantity,notes
+U1,ESP32-C6-DevKitC-1,1,USB powered development board
+SW1-SW2,Normally-open pushbutton,2,GPIO4 and GPIO5 to GND
+D1,LED low-current,1,GPIO8 via resistor
+R1,1k ohm resistor,1,LED current limit
+J1,USB-C cable and 5V supply,1,regulated supply; verify board current needs
